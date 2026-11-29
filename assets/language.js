@@ -1,14 +1,10 @@
 // The shared portfolio preference also works on a link opened directly from a résumé.
 window.HuxcastiLanguage = (() => {
-  const key = 'huxcasti.language';
   const valid = value => value === 'es' || value === 'en';
-  const query = new URL(location.href).searchParams.get('lang');
-  let preference;
-  try { preference = localStorage.getItem(key); } catch {}
-  const supported = (navigator.languages || [navigator.language])
-    .map(tag => tag.toLowerCase().split('-')[0]).find(valid);
-  let language = valid(query) ? query : valid(preference) ? preference : supported || 'es';
-  let explicit = valid(query) || valid(preference);
+  const detect = () => (navigator.languages?.length ? navigator.languages : [navigator.language])
+    .filter(Boolean).map(tag => tag.toLowerCase().split('-')[0]).find(valid) || 'es';
+  let language = detect();
+  const explicit = false;
   const messages = new Map();
   const originals = new WeakMap();
   const originalAttrs = new WeakMap();
@@ -17,9 +13,7 @@ window.HuxcastiLanguage = (() => {
 
   function remember() {
     document.documentElement.lang = language;
-    if (explicit) {
-      try { localStorage.setItem(key, language); } catch {}
-    }
+
   }
   remember();
 
@@ -80,41 +74,20 @@ window.HuxcastiLanguage = (() => {
     }
   }
 
-  function select(next) {
-    if (!valid(next)) return;
+  window.addEventListener('languagechange', () => {
+    const next = detect();
+    if (next === language) return;
     language = next;
-    explicit = true;
     remember();
-    const url = new URL(location.href);
-    url.searchParams.set('lang', language);
-    history.replaceState(history.state, '', url);
     window.dispatchEvent(new Event('huxcasti-language'));
-  }
+  });
   function subscribe(callback) {
     window.addEventListener('huxcasti-language', callback);
     return () => window.removeEventListener('huxcasti-language', callback);
   }
 
   class LanguageMenu extends HTMLElement {
-    connectedCallback() {
-      if (!this.select) {
-        this.select = document.createElement('select');
-        for (const [id, label] of [['es','Español'], ['en','English']]) {
-          const option = new Option(label, id);
-          option.lang = id;
-          this.select.add(option);
-        }
-        this.select.addEventListener('change', () => select(this.select.value));
-        this.append(this.select);
-      }
-      const sync = () => {
-        this.select.value = language;
-        this.select.setAttribute('aria-label', language === 'es' ? 'Idioma' : 'Language');
-      };
-      sync();
-      this.unsubscribe = subscribe(sync);
-    }
-    disconnectedCallback() { this.unsubscribe?.(); }
+    connectedCallback() { this.hidden = true; this.style.setProperty('display','none','important'); }
   }
   customElements.define('hx-language', LanguageMenu);
   return {
