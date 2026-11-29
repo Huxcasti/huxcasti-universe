@@ -1970,6 +1970,11 @@ body.hx-page-inactive #fallback .hx-santa-flight{animation-play-state:paused!imp
 #fallback .hx-hero{padding-top:42px}
 #fallback .hx-hero h2{margin-top:18px}
 @media(max-width:700px){#fallback .hx-site-header{min-height:56px;padding-top:8px;padding-bottom:8px}#fallback .hx-hero{padding-top:20px}#fallback .hx-hero h2{margin-top:12px}}
+
+/* Give the last navigation link breathing room inside the header */
+#fallback .hx-site-header{box-sizing:border-box;padding-right:20px}
+#fallback .hx-site-header .hx-site-nav{margin-right:0;padding-right:4px;box-sizing:border-box}
+@media(max-width:700px){#fallback .hx-site-header{padding-right:14px;padding-left:3px}#fallback .hx-site-header .hx-site-nav{padding-right:2px}}
 </style>
 <script src="/assets/language.js?v=20261129-auto"></script>
 <link rel="stylesheet" href="/assets/language.css">
