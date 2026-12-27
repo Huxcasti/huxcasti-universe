@@ -156,3 +156,31 @@ HuxcastiLanguage.add({
   "Comencé como repartidor y pasé a supervisar operaciones de entrega, coordinar tiempos y resolver incidencias.": "I started as a delivery driver and moved into supervising delivery operations, coordinating schedules and resolving issues.",
   "Experiencia en supervisión de logística y producción, coordinación de salidas, choferes y tiempos operacionales.": "Experience supervising logistics and production, coordinating dispatches, drivers and operational schedules."
 });
+
+// December 27: featured operations-focused case studies.
+HuxcastiLanguage.add({
+  "CASOS DESTACADOS": "FEATURED CASE STUDIES",
+  "Operaciones convertidas en soluciones digitales": "Turning operations into digital solutions",
+  "Tres proyectos que conectan experiencia supervisando equipos y procesos con tecnología, diseño de flujos y pruebas.": "Three projects connecting experience supervising teams and workflows with technology, workflow design and testing.",
+  "01 · Logística y mantenimiento": "01 · Logistics and maintenance",
+  "Fleet Manager · Wilx Logistics": "Fleet Manager · Wilx Logistics",
+  "Prototipo de gestión de flota inspirado en mi experiencia como supervisor de operaciones. Organiza vehículos, millaje, mantenimiento, averías y gastos.": "Fleet management prototype inspired by my operations supervision experience. It organizes vehicles, mileage, maintenance, damage reports and expenses.",
+  "Demo independiente · Datos ficticios": "Standalone demo · Sample data",
+  "Explorar proyecto Fleet ↗": "Explore Fleet project ↗",
+  "Ver código ↗": "View source ↗",
+  "02 · Expedientes digitales": "02 · Digital records",
+  "Sistema de expedientes que facilita registrar clientes, documentar tratamientos y consultar el historial de visitas desde una tablet o un celular.": "Client records system that streamlines registration, treatment documentation and visit history on tablets and phones.",
+  "Demo con clientes ficticios": "Demo with sample clients",
+  "Ver demo de expedientes ↗": "View client records demo ↗",
+  "03 · Operaciones de boletería": "03 · Ticketing operations",
+  "Prototipo de boletería con selección de asientos, venta en mostrador, validación QR y panel administrativo.": "Ticketing prototype with seat selection, counter sales, QR validation and an administrative dashboard.",
+  "Demo administrativa · Sin pagos reales": "Admin demo · No real payments",
+  "Ver demo de boletería ↗": "View ticketing demo ↗",
+  "Conoce mi experiencia profesional ↗": "Explore my professional experience ↗",
+  "Explora cinco proyectos. Las demostraciones administrativas utilizan datos ficticios; los prototipos y el videojuego siguen en desarrollo.": "Explore five projects. Administrative demos use sample data; prototypes and the video game are in development.",
+  "04 · Reservaciones y eventos": "04 · Events and bookings",
+  "05 · Videojuego 3D en desarrollo": "05 · 3D video game in development",
+  "Gestión de flota, flujos de mantenimiento y registro de incidencias. Proyecto de demostración, no una afirmación de implementación comercial.": "Fleet management, maintenance workflows and incident reporting. A demonstration project, not a claim of commercial deployment.",
+  "02 · Sistema de gestión": "02 · Client records",
+  "Operaciones, logística y soluciones digitales": "Operations, logistics and digital solutions"
+});
