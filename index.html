@@ -1946,11 +1946,11 @@ body.hx-page-inactive #fallback .hx-portfolio a.f-wheelie .f-ball{animation-play
 #fallback .hx-site-header{overflow:visible}
 #fallback .hx-site-header .hx-site-nav{flex:0 0 auto;margin-left:0}
 #fallback .hx-newyear-lane{position:relative;flex:1 1 0;min-width:0;height:40px;pointer-events:none;overflow:hidden}
-#fallback .hx-newyear-lane svg{position:absolute;width:80px;height:62px;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.9}
+#fallback .hx-newyear-lane svg{position:absolute;width:min(100%,40px);height:auto;aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.9}
 #fallback .hx-newyear-sky{position:absolute;inset:0 0 auto;height:230px;overflow:hidden;z-index:0;pointer-events:none;opacity:.8}
 #fallback .hx-newyear-sky svg{position:absolute;display:block;width:clamp(84px,16vw,164px);height:auto;overflow:visible;filter:drop-shadow(0 0 5px currentColor)}
-#fallback .hx-newyear-sky .hx-fw-left{left:0;top:10px;color:#f4c06a}
-#fallback .hx-newyear-sky .hx-fw-right{right:0;top:40px;color:#71dfff}
+#fallback .hx-newyear-sky .hx-fw-left{left:14px;top:14px;color:#f4c06a}
+#fallback .hx-newyear-sky .hx-fw-right{right:14px;top:40px;color:#71dfff}
 #fallback .hx-newyear-sky .hx-fw-small{left:15%;top:108px;width:84px;color:#bba0ff;opacity:.75}
 #fallback .hx-newyear-sky .hx-fw-center{right:14%;top:120px;width:74px;color:#ffcf85;opacity:.75}
 #fallback .hx-newyear-sky .hx-fw-burst,#fallback .hx-newyear-lane .hx-fw-burst{transform-origin:50% 50%;transform-box:fill-box;animation:hx-newyear-burst 5.6s cubic-bezier(.18,.58,.28,1) infinite;animation-delay:var(--fw-delay,0s)}
@@ -1962,7 +1962,7 @@ body.hx-page-inactive #fallback .hx-portfolio a.f-wheelie .f-ball{animation-play
 #fallback .hx-site-header .f-brand img{width:39px;height:39px;object-fit:contain;flex:none;filter:drop-shadow(0 0 7px #1fd9e688)}
 #fallback .hx-hero{padding-top:42px}
 #fallback .hx-hero h2{margin-top:18px}
-@media(max-width:700px){#fallback .hx-site-header{min-height:56px;padding-top:8px;padding-bottom:8px}#fallback .hx-site-header .f-brand img{width:32px;height:32px}#fallback .hx-newyear-lane{height:34px}#fallback .hx-newyear-lane svg{width:42px;height:42px}#fallback .hx-newyear-sky{height:190px;opacity:.65}#fallback .hx-newyear-sky .hx-fw-left{left:-30px;top:4px}#fallback .hx-newyear-sky .hx-fw-right{right:-30px;top:38px}#fallback .hx-newyear-sky .hx-fw-small{left:-12px;top:112px;width:55px}#fallback .hx-newyear-sky .hx-fw-center{right:-8px;top:112px;width:50px}#fallback .hx-hero{padding-top:20px}#fallback .hx-hero h2{margin-top:12px}}
+@media(max-width:700px){#fallback .hx-site-header{min-height:56px;padding-top:8px;padding-bottom:8px}#fallback .hx-site-header .f-brand img{width:32px;height:32px}#fallback .hx-newyear-lane{height:34px}#fallback .hx-newyear-lane svg{width:min(100%,32px);height:auto}#fallback .hx-newyear-sky{height:210px;opacity:.72}#fallback .hx-newyear-sky .hx-fw-left{left:12px;top:8px;width:74px}#fallback .hx-newyear-sky .hx-fw-right{right:12px;top:28px;width:76px}#fallback .hx-newyear-sky .hx-fw-small{left:12px;top:112px;width:54px}#fallback .hx-newyear-sky .hx-fw-center{right:12px;top:112px;width:52px}#fallback .hx-hero{padding-top:20px}#fallback .hx-hero h2{margin-top:12px}}
 @media(prefers-reduced-motion:reduce){#fallback .hx-newyear-sky *,#fallback .hx-newyear-lane *{animation:none!important}#fallback .hx-fw-launch{display:none}#fallback .hx-fw-burst{opacity:.45}}
 body.hx-page-inactive #fallback .hx-newyear-sky *,body.hx-page-inactive #fallback .hx-newyear-lane *{animation-play-state:paused!important}
 
