@@ -1975,14 +1975,17 @@ body.hx-page-inactive #fallback .hx-newyear-sky *,body.hx-page-inactive #fallbac
 #fallback .hx-newyear-sky .hx-fw-low-left{left:clamp(14px,4vw,70px);top:62%;width:clamp(68px,10vw,120px)}
 #fallback .hx-newyear-sky .hx-fw-low-right{right:clamp(14px,4vw,70px);top:69%;width:clamp(66px,10vw,112px)}
 #fallback .hx-newyear-lane{display:flex;align-items:center;justify-content:center;gap:3px}
-#fallback .hx-newyear-year{position:relative;flex:0 0 auto;font-size:clamp(10px,1.4vw,15px);font-weight:850;letter-spacing:.12em;color:#ffd791;text-shadow:0 0 8px #ffb74c80;line-height:1;white-space:nowrap}
+#fallback .hx-newyear-year{position:relative;flex:0 0 auto;font-size:clamp(20px,2.25vw,27px);font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:.06em;color:#ffe3a5;text-shadow:0 0 5px #ffd47caa,0 0 13px #e3a02c65;line-height:1.08;white-space:nowrap;animation:hx-newyear-year-glow 3.8s ease-in-out infinite}
+@keyframes hx-newyear-year-glow{0%,100%{text-shadow:0 0 5px #ffd47c99,0 0 12px #e3a02c55}50%{text-shadow:0 0 7px #ffeabfcc,0 0 18px #e3a02c90}}
+@media(prefers-reduced-motion:reduce){#fallback .hx-newyear-year{animation:none}}
+body.hx-page-inactive #fallback .hx-newyear-year{animation-play-state:paused}
 #fallback .hx-newyear-lane svg{position:relative;left:auto;top:auto;transform:none;flex:0 1 31px;max-width:31px;min-width:0;width:31px;height:auto}
 #fallback .hx-newyear-confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 #fallback .hx-newyear-confetti i{position:absolute;left:var(--cx);top:-10px;width:var(--cs);height:calc(var(--cs) * 2);background:var(--cc);border-radius:1px;box-shadow:0 0 5px var(--cc);opacity:0;animation:hx-newyear-confetti-fall var(--ct) linear infinite;animation-delay:var(--cd)}
 @keyframes hx-newyear-confetti-fall{0%{transform:translate(0,0) rotate(0deg);opacity:0}12%{opacity:.8}76%{opacity:.55}100%{transform:translate(18px,90vh) rotate(410deg);opacity:0}}
-@media(max-width:700px){#fallback .hx-newyear-sky{inset:57px 0 0;height:auto;opacity:.49}#fallback .hx-newyear-sky .hx-fw-left{left:12px;top:4%;width:74px}#fallback .hx-newyear-sky .hx-fw-right{right:12px;top:11%;width:76px}#fallback .hx-newyear-sky .hx-fw-small{left:12px;top:33%;width:54px}#fallback .hx-newyear-sky .hx-fw-center{right:12px;top:41%;width:52px}#fallback .hx-newyear-sky .hx-fw-low-left{left:12px;top:61%;width:66px}#fallback .hx-newyear-sky .hx-fw-low-right{right:12px;top:71%;width:62px}#fallback .hx-newyear-lane svg{width:23px;max-width:23px;flex-basis:23px}#fallback .hx-newyear-year{font-size:11px;letter-spacing:.06em}}
+@media(max-width:700px){#fallback .hx-newyear-sky{inset:57px 0 0;height:auto;opacity:.49}#fallback .hx-newyear-sky .hx-fw-left{left:12px;top:4%;width:74px}#fallback .hx-newyear-sky .hx-fw-right{right:12px;top:11%;width:76px}#fallback .hx-newyear-sky .hx-fw-small{left:12px;top:33%;width:54px}#fallback .hx-newyear-sky .hx-fw-center{right:12px;top:41%;width:52px}#fallback .hx-newyear-sky .hx-fw-low-left{left:12px;top:61%;width:66px}#fallback .hx-newyear-sky .hx-fw-low-right{right:12px;top:71%;width:62px}#fallback .hx-newyear-lane svg{width:23px;max-width:23px;flex-basis:23px}#fallback .hx-newyear-year{font-size:clamp(16px,4.7vw,20px);letter-spacing:.035em}}
 @media(max-height:420px){#fallback .hx-newyear-sky .hx-fw-low-left,#fallback .hx-newyear-sky .hx-fw-low-right{display:none}}
-@media(max-width:350px){#fallback .hx-newyear-lane svg{display:none}#fallback .hx-newyear-year{font-size:10px}}
+@media(max-width:350px){#fallback .hx-newyear-lane svg{display:none}#fallback .hx-newyear-year{font-size:14px;letter-spacing:0}}
 @media(prefers-reduced-motion:reduce){#fallback .hx-newyear-confetti{display:none}#fallback .hx-newyear-sky{opacity:.25}}
 
 /* Give the last navigation link breathing room inside the header */
