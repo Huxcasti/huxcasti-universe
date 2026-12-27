@@ -2012,6 +2012,15 @@ body.hx-page-inactive #fallback .hx-santa-flight{animation-play-state:paused!imp
 #fallback .hx-featured-profile{text-align:center;padding:22px 0 3px}
 #fallback .hx-featured-profile a{display:inline-block}
 @media(max-width:720px){#fallback .hx-featured{margin:19px auto 8px;padding:0 3px}#fallback .hx-featured-grid{grid-template-columns:1fr;gap:10px}#fallback .hx-featured-card{padding:17px}#fallback .hx-featured-card h3{font-size:19px}#fallback .hx-featured-head p{max-width:360px;margin:auto}}
+
+/* Compact professional availability link, kept separate from client actions. */
+#fallback .hx-remote-cta{display:flex;justify-content:center;padding:15px 12px 0}
+#fallback .hx-remote-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;max-width:100%;min-height:44px;padding:10px 15px;border:1px solid #376c79;background:#102d39;border-radius:999px;color:#d9f8ff;font-size:12px;font-weight:750;line-height:1.35;text-decoration:none;transition:background .2s,border-color .2s}
+#fallback .hx-remote-link:hover{background:#164451;border-color:#78d0dd}
+#fallback .hx-remote-link:focus-visible{outline:2px solid #9cecf6;outline-offset:4px}
+#fallback .hx-remote-indicator{width:8px;height:8px;border-radius:50%;background:#72dba6;box-shadow:0 0 0 3px #72dba61a;flex:none}
+#fallback .hx-remote-link svg{width:15px;height:15px;flex:none;color:#7ee3ec}
+@media(max-width:600px){#fallback .hx-remote-cta{padding:12px 8px 0}#fallback .hx-remote-link{font-size:12px;min-height:44px;padding:10px 13px}}
 </style>
 <script src="/assets/language.js?v=20261129-auto"></script>
 <link rel="stylesheet" href="/assets/language.css">
@@ -2106,6 +2115,7 @@ body.hx-page-inactive #fallback .hx-santa-flight{animation-play-state:paused!imp
   </div>
   <section class="hx-portfolio" id="proyectos" aria-labelledby="hx-projects-title">
     <div class="f-title"><div class="f-kicker">PORTAFOLIO</div><h1 id="hx-projects-title"><em>Proyectos seleccionados</em></h1><p>Páginas web y sistemas a la medida. Explora los planetas para conocer nuestro trabajo.</p></div>
+  <div class="hx-remote-cta"><a href="perfil.html" class="hx-remote-link"><span class="hx-remote-indicator" aria-hidden="true"></span><span>Disponible para trabajo remoto</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
   <div class="hx-featured" aria-labelledby="hx-featured-title">
     <div class="hx-featured-head"><div class="hx-featured-kicker">CASOS DESTACADOS</div><h2 id="hx-featured-title">Operaciones convertidas en soluciones digitales</h2><p>Tres proyectos que conectan experiencia supervisando equipos y procesos con tecnología, diseño de flujos y pruebas.</p></div>
     <div class="hx-featured-grid">
