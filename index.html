@@ -2774,6 +2774,6 @@ body.hx-year-reading #fallback .hx-year-static{display:block}
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d245e79e92c54eeca403119634422dec"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* Keep the seasonal animation out of the reader's way while browsing the portfolio. */
-(()=>{const setReading=()=>document.body.classList.toggle('hx-year-reading',window.scrollY>140);setReading();window.addEventListener('scroll',setReading,{passive:true});})();
+(()=>{const scroller=document.getElementById('fallback');const setReading=()=>document.body.classList.toggle('hx-year-reading',Math.max(window.scrollY||0,scroller?.scrollTop||0)>140);setReading();window.addEventListener('scroll',setReading,{passive:true});scroller?.addEventListener('scroll',setReading,{passive:true});})();
 </script>
 </body></html>
