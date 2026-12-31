@@ -1993,21 +1993,12 @@ body.hx-page-inactive #fallback .hx-newyear-year{animation-play-state:paused}
 #fallback .hx-newyear-lane{height:58px;gap:2px}
 #fallback .hx-newyear-lane svg.hx-year-scene{display:block;position:relative;flex:0 1 205px;width:min(100%,205px);height:auto;max-width:205px;max-height:58px;min-width:0;overflow:hidden;aspect-ratio:210/60;opacity:1;transform:none}
 #fallback .hx-year-numerals{filter:drop-shadow(0 0 4px #e4af5377)}
-#fallback .hx-year-six,#fallback .hx-year-seven,#fallback .hx-year-elf{transform-box:view-box;transform-origin:0 0;will-change:transform,opacity}
-#fallback .hx-year-six{animation:hx-elf-six 28s ease-in-out infinite}
-#fallback .hx-year-seven{animation:hx-elf-seven 28s ease-in-out infinite}
-#fallback .hx-year-elf{animation:hx-elf-walk 28s ease-in-out infinite}
-#fallback .hx-year-reset-spark{opacity:0;animation:hx-elf-spark 28s ease-in-out infinite}
-#fallback .hx-year-static{display:none}
-@keyframes hx-elf-six{0%,14%{transform:translate(0,0);opacity:1}16%{transform:translate(1px,-3px);opacity:1}26%,91%{transform:translate(110px,-3px);opacity:1}92%{transform:translate(110px,-3px);opacity:0}93%{transform:translate(0,0);opacity:0}97%,100%{transform:translate(0,0);opacity:1}}
-@keyframes hx-elf-seven{0%,26.4%{transform:translate(110px,-3px);opacity:1}38%{transform:translate(1px,-3px);opacity:1}40%,91%{transform:translate(0,0);opacity:1}95%{transform:translate(0,0);opacity:0}96%{transform:translate(110px,-3px);opacity:0}99%,100%{transform:translate(110px,-3px);opacity:1}}
-@keyframes hx-elf-walk{0%,4%{transform:translate(110px,0)}14%{transform:translate(0,0)}16%{transform:translate(1px,-3px)}26%,26.4%{transform:translate(110px,-3px)}38%{transform:translate(1px,-3px)}40%,43%{transform:translate(0,0)}53%{transform:translate(55px,0)}57%,100%{transform:translate(110px,0)}}
-@keyframes hx-elf-spark{0%,89%{opacity:0}92%,95%{opacity:1}99%,100%{opacity:0}}
-body.hx-year-reading #fallback .hx-year-animated,#fallback .hx-year-static{display:none}
-body.hx-year-reading #fallback .hx-year-static{display:block}
+#fallback .hx-year-digit,#fallback .hx-year-elf{pointer-events:none}
+#fallback .hx-year-reset-spark{opacity:0}
+body.hx-year-reading #fallback .hx-year-animated{display:none}
 @media(max-width:700px){#fallback .hx-newyear-lane{height:45px;gap:0}#fallback .hx-newyear-lane svg.hx-year-scene{width:min(100%,170px);max-width:170px;max-height:45px;flex-basis:170px}}
 @media(max-width:460px){#fallback .hx-newyear-lane svg.hx-year-scene{display:block}#fallback .hx-newyear-lane svg.hx-fw-header{display:none}}
-@media(prefers-reduced-motion:reduce){#fallback .hx-year-animated{display:none!important}#fallback .hx-year-static{display:block!important}}
+@media(prefers-reduced-motion:reduce){#fallback .hx-year-animated{display:none!important}}
 
 
 /* Articulated miniature: shaded clothing, opposing strides, arm reach and a slight lean while carrying a numeral. */
@@ -2020,8 +2011,6 @@ body.hx-year-reading #fallback .hx-year-static{display:block}
 @keyframes hx-elf-grasp{0%,4%,12%,13%,40.5%,43%,57%,100%{transform:rotate(0deg)}5%,7%,9%,11%,44%,46%,48%,50%,52%,54%,56%{transform:rotate(12deg)}6%,8%,10%,12.5%,45%,47%,49%,51%,53%,55%{transform:rotate(-12deg)}14%,16%,26%,26.4%,38%,39%{transform:rotate(65deg)}40%{transform:rotate(33deg)}}
 @keyframes hx-elf-grasp-back{0%,4%,12%,13%,40.5%,43%,57%,100%{transform:rotate(0deg)}5%,7%,9%,11%,44%,46%,48%,50%,52%,54%,56%{transform:rotate(-11deg)}6%,8%,10%,12.5%,45%,47%,49%,51%,53%,55%{transform:rotate(11deg)}14%,16%,26%,26.4%,38%,39%{transform:rotate(75deg)}40%{transform:rotate(33deg)}}
 
-#fallback .hx-elf-turn{transform-box:fill-box;transform-origin:50% 50%;animation:hx-elf-turn 28s steps(1,end) infinite}
-@keyframes hx-elf-turn{0%,42.5%{transform:scaleX(1)}43%,57%{transform:scaleX(-1)}58%,100%{transform:scaleX(1)}}
 /* Give the last navigation link breathing room inside the header */
 #fallback .hx-site-header{box-sizing:border-box;padding-right:20px}
 #fallback .hx-site-header .hx-site-nav{margin-right:0;padding-right:4px;box-sizing:border-box}
@@ -2155,11 +2144,7 @@ body.hx-year-reading #fallback .hx-year-static{display:block}
     <div class="hx-newyear-lane" aria-hidden="true"><svg class="hx-year-scene" viewBox="0 0 210 60" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
   <g class="hx-year-numerals" font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="39" font-weight="900" fill="#ffe3a5">
     <text x="34" y="42" textLength="74" lengthAdjust="spacingAndGlyphs">202</text>
-    <g class="hx-year-animated">
-      <g class="hx-year-six"><text x="109" y="42" textLength="26" lengthAdjust="spacingAndGlyphs">6</text></g>
-      <g class="hx-year-seven"><text x="109" y="42" textLength="26" lengthAdjust="spacingAndGlyphs">7</text></g>
-    </g>
-    <text class="hx-year-static" x="109" y="42" textLength="26" lengthAdjust="spacingAndGlyphs">7</text>
+    <g class="hx-year-digit"><text class="hx-year-digit-text" x="109" y="42" textLength="26" lengthAdjust="spacingAndGlyphs">7</text></g>
   </g>
   <g class="hx-year-animated">
     <g class="hx-year-elf"><g transform="translate(142 44) scale(.76)"><g class="hx-elf-turn">
@@ -2798,6 +2783,47 @@ body.hx-year-reading #fallback .hx-year-static{display:block}
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d245e79e92c54eeca403119634422dec"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* Keep the seasonal animation out of the reader's way while browsing the portfolio. */
-(()=>{const scroller=document.getElementById('fallback');const setReading=()=>document.body.classList.toggle('hx-year-reading',Math.max(window.scrollY||0,scroller?.scrollTop||0)>140);setReading();window.addEventListener('scroll',setReading,{passive:true});scroller?.addEventListener('scroll',setReading,{passive:true});})();
+(()=>{
+  const scroller=document.getElementById('fallback'),scene=document.querySelector('.hx-year-scene');
+  if(!scene)return;
+  const digit=scene.querySelector('.hx-year-digit'),text=scene.querySelector('.hx-year-digit-text'),elf=scene.querySelector('.hx-year-elf'),turn=scene.querySelector('.hx-elf-turn'),spark=scene.querySelector('.hx-year-reset-spark');
+  const reduced=window.matchMedia('(prefers-reduced-motion:reduce)');
+  const ease=t=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)};
+  const range=(p,a,b)=>ease((p-a)/(b-a));
+  const mix=(a,b,t)=>a+(b-a)*t;
+  const move=(node,x,y)=>node.setAttribute('transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+')');
+  const changeDigit=(value,x,y,alpha=1)=>{if(text.textContent!==value)text.textContent=value;move(digit,x,y);digit.style.opacity=String(alpha);};
+  let frame=0,started=0,active=false;
+  function paint(p){
+    let x=110,y=0,dx=0,dy=0,value='6',alpha=1,glow=0;
+    if(p<4){}
+    else if(p<14){x=mix(110,0,range(p,4,14));}
+    else if(p<16){const t=range(p,14,16);x=dx=t;y=dy=-3*t;}
+    else if(p<26){const t=range(p,16,26);x=dx=mix(1,110,t);y=dy=-3;}
+    else if(p<26.4){x=dx=110;y=dy=-3;}
+    else if(p<38){value='7';const t=range(p,26.4,38);x=dx=mix(110,1,t);y=dy=-3;}
+    else if(p<40){value='7';const t=range(p,38,40);x=dx=1-t;y=dy=mix(-3,0,t);}
+    else if(p<43){value='7';x=0;}
+    else if(p<53){value='7';x=mix(0,55,range(p,43,53));}
+    else if(p<57){value='7';x=mix(55,110,range(p,53,57));}
+    else if(p<89){value='7';}
+    else if(p<93){value='7';glow=range(p,89,92);alpha=1-range(p,91,93);}
+    else if(p<97){value='6';glow=1;alpha=range(p,93,97);}
+    else{value='6';glow=1-range(p,97,99);}
+    changeDigit(value,dx,dy,alpha);
+    move(elf,x,y);
+    turn.setAttribute('transform',p>=43&&p<57?'scale(-1 1)':'scale(1 1)');
+    spark.style.opacity=String(glow);
+  }
+  function tick(now){if(!active)return;paint(((now-started)%28000)/280);frame=requestAnimationFrame(tick);}
+  function setReading(){
+    const reading=Math.max(window.scrollY||0,scroller?.scrollTop||0)>140;
+    const quiet=reading||reduced.matches||document.hidden;
+    document.body.classList.toggle('hx-year-reading',quiet);
+    if(quiet){active=false;cancelAnimationFrame(frame);changeDigit('7',0,0,1);move(elf,110,0);spark.style.opacity='0';return;}
+    if(!active){active=true;started=performance.now();paint(0);frame=requestAnimationFrame(tick);}
+  }
+  setReading();window.addEventListener('scroll',setReading,{passive:true});scroller?.addEventListener('scroll',setReading,{passive:true});document.addEventListener('visibilitychange',setReading);reduced.addEventListener?.('change',setReading);
+})();
 </script>
 </body></html>
