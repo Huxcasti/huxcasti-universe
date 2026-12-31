@@ -2793,7 +2793,7 @@ body.hx-year-reading #fallback .hx-year-animated{display:none}
   const mix=(a,b,t)=>a+(b-a)*t;
   const move=(node,x,y)=>node.setAttribute('transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+')');
   const changeDigit=(value,x,y,alpha=1)=>{if(text.textContent!==value)text.textContent=value;move(digit,x,y);digit.style.opacity=String(alpha);};
-  let frame=0,started=0,active=false;
+  let frame=0,elapsed=0,last=0,active=false,reading=false;
   function paint(p){
     let x=110,y=0,dx=0,dy=0,value='6',alpha=1,glow=0;
     if(p<4){}
@@ -2815,13 +2815,32 @@ body.hx-year-reading #fallback .hx-year-animated{display:none}
     turn.setAttribute('transform',p>=43&&p<57?'scale(-1 1)':'scale(1 1)');
     spark.style.opacity=String(glow);
   }
-  function tick(now){if(!active)return;paint(((now-started)%28000)/280);frame=requestAnimationFrame(tick);}
+  // Scrolling can suspend the story only once it has naturally reached 2027.
+  // Returning to the top resumes the long 2027 hold, never jumps to 2026.
+  const holdAt=57*280;
+  const isSettled=p=>p>=57&&p<89;
+  function stop(){active=false;cancelAnimationFrame(frame);frame=0;}
+  function holdYear(){stop();elapsed=holdAt;paint(57);document.body.classList.add('hx-year-reading');}
+  function tick(now){
+    if(!active)return;
+    elapsed=(elapsed+Math.max(0,now-last))%28000;last=now;
+    const p=elapsed/280;
+    paint(p);
+    if(reading&&isSettled(p)){holdYear();return;}
+    frame=requestAnimationFrame(tick);
+  }
+  function start(){
+    document.body.classList.remove('hx-year-reading');
+    if(active)return;
+    scene.querySelectorAll('.hx-elf-leg,.hx-elf-upper,.hx-elf-arm').forEach(node=>node.style.animationDelay='-'+elapsed+'ms');
+    active=true;last=performance.now();paint(elapsed/280);frame=requestAnimationFrame(tick);
+  }
   function setReading(){
-    const reading=Math.max(window.scrollY||0,scroller?.scrollTop||0)>140;
-    const quiet=reading||reduced.matches||document.hidden;
-    document.body.classList.toggle('hx-year-reading',quiet);
-    if(quiet){active=false;cancelAnimationFrame(frame);changeDigit('7',0,0,1);move(elf,110,0);spark.style.opacity='0';return;}
-    if(!active){active=true;started=performance.now();paint(0);frame=requestAnimationFrame(tick);}
+    reading=Math.max(window.scrollY||0,scroller?.scrollTop||0)>140;
+    if(reduced.matches){holdYear();return;}
+    if(document.hidden){stop();return;}
+    if(reading&&isSettled(elapsed/280)){holdYear();return;}
+    start();
   }
   setReading();window.addEventListener('scroll',setReading,{passive:true});scroller?.addEventListener('scroll',setReading,{passive:true});document.addEventListener('visibilitychange',setReading);reduced.addEventListener?.('change',setReading);
 })();
