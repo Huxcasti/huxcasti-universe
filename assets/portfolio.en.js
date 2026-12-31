@@ -184,3 +184,14 @@ HuxcastiLanguage.add({
   "02 · Sistema de gestión": "02 · Client records",
   "Operaciones, logística y soluciones digitales": "Operations, logistics and digital solutions"
 });
+
+// December 31: professional portfolio previews and contact options.
+HuxcastiLanguage.add({
+  "Soy el fundador de Huxcasti. Desarrollo soluciones digitales para negocios desde Puerto Rico: páginas web, sistemas de reservas, expedientes y herramientas de gestión. Mi experiencia como supervisor de operaciones y logística me ayuda a entender las necesidades reales de una empresa. Utilizo Codex para desarrollar y revisar cambios, y sigo fortaleciendo mis conocimientos de programación.": "I'm the founder of Huxcasti. I build digital solutions for businesses from Puerto Rico: websites, booking systems, client records and management tools. My background in operations and logistics supervision helps me understand real business needs. I use Codex to develop and review changes while continuing to build my programming skills.",
+  "Trabajo con Codex como asistente de desarrollo: defino requisitos, divido las funciones en tareas, reviso los cambios y compruebo el resultado con pruebas funcionales. Uso JavaScript, Supabase y GitHub para desarrollar y mantener mis proyectos.": "I work with Codex as a development assistant: I define requirements, break features into tasks, review changes and verify the results through functional testing. I use JavaScript, Supabase and GitHub to develop and maintain my projects.",
+  "Captura real del panel de flota con datos ficticios": "Actual fleet dashboard screenshot with fictional data",
+  "Captura real del panel de expedientes sin datos de clientes": "Actual records dashboard screenshot without client data",
+  "Captura real de la boletería administrativa simulada": "Actual simulated box-office screenshot",
+  "Enviar email ↗": "Send email ↗",
+  "Ver LinkedIn ↗": "View LinkedIn ↗"
+});
