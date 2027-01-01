@@ -2002,15 +2002,18 @@ body.hx-year-reading #fallback .hx-year-animated{display:none}
 
 
 /* Articulated miniature: shaded clothing, opposing strides, arm reach and a slight lean while carrying a numeral. */
-#fallback .hx-elf-leg{transform-box:fill-box;transform-origin:50% 3%;animation:hx-elf-stride 28s ease-in-out infinite}
-#fallback .hx-elf-upper{transform-box:fill-box;transform-origin:50% 98%;animation:hx-elf-lean 28s ease-in-out infinite}
-#fallback .hx-elf-arm{transform-box:fill-box;transform-origin:50% 3%;animation:hx-elf-grasp 28s ease-in-out infinite}
+#fallback .hx-elf-leg{transform-box:fill-box;transform-origin:50% 3%;animation:hx-elf-stride 40s ease-in-out infinite}
+#fallback .hx-elf-upper{transform-box:fill-box;transform-origin:50% 98%;animation:hx-elf-lean 40s ease-in-out infinite}
+#fallback .hx-elf-arm{transform-box:fill-box;transform-origin:50% 3%;animation:hx-elf-grasp 40s ease-in-out infinite}
 #fallback .hx-elf-rear-arm{animation-name:hx-elf-grasp-back}
-@keyframes hx-elf-stride{0%,4%,14%,15.5%,26%,26.4%,38%,40%,43%,57%,100%{transform:rotate(0deg)}5%,7%,9%,11%,13%,17%,19%,21%,23%,25%,27%,29%,31%,33%,35%,37%,44%,46%,48%,50%,52%,54%,56%{transform:rotate(calc(var(--stride) * 18deg))}6%,8%,10%,12%,18%,20%,22%,24%,28%,30%,32%,34%,36%,45%,47%,49%,51%,53%,55%{transform:rotate(calc(var(--stride) * -18deg))}}
-@keyframes hx-elf-lean{0%,4%,13%,26%,26.4%,37%,40%,43%,57%,100%{transform:rotate(0deg) translateY(0)}6%,8%,10%,12%,44%,46%,48%,50%,52%,54%,56%{transform:rotate(-2deg) translateY(-.75px)}14%,15.5%{transform:rotate(-7deg) translateY(1px)}17%,19%,21%,23%,25%{transform:rotate(5deg) translateY(-.6px)}27%,29%,31%,33%,35%{transform:rotate(-4deg) translateY(-.6px)}38%,39%{transform:rotate(-6deg) translateY(1px)}}
-@keyframes hx-elf-grasp{0%,4%,12%,13%,40.5%,43%,57%,100%{transform:rotate(0deg)}5%,7%,9%,11%,44%,46%,48%,50%,52%,54%,56%{transform:rotate(12deg)}6%,8%,10%,12.5%,45%,47%,49%,51%,53%,55%{transform:rotate(-12deg)}14%,16%,26%,26.4%,38%,39%{transform:rotate(65deg)}40%{transform:rotate(33deg)}}
-@keyframes hx-elf-grasp-back{0%,4%,12%,13%,40.5%,43%,57%,100%{transform:rotate(0deg)}5%,7%,9%,11%,44%,46%,48%,50%,52%,54%,56%{transform:rotate(-11deg)}6%,8%,10%,12.5%,45%,47%,49%,51%,53%,55%{transform:rotate(11deg)}14%,16%,26%,26.4%,38%,39%{transform:rotate(75deg)}40%{transform:rotate(33deg)}}
+@keyframes hx-elf-stride{0%,2.8%,9.8%,10.85%,18.2%,18.48%,26.6%,28%,30.1%,39.9%,70%{transform:rotate(0deg)}3.5%,4.9%,6.3%,7.7%,9.1%,11.9%,13.3%,14.7%,16.1%,17.5%,18.9%,20.3%,21.7%,23.1%,24.5%,25.9%,30.8%,32.2%,33.6%,35%,36.4%,37.8%,39.2%{transform:rotate(calc(var(--stride) * 18deg))}4.2%,5.6%,7%,8.4%,12.6%,14%,15.4%,16.8%,19.6%,21%,22.4%,23.8%,25.2%,31.5%,32.9%,34.3%,35.7%,37.1%,38.5%{transform:rotate(calc(var(--stride) * -18deg))}}
+@keyframes hx-elf-lean{0%,2.8%,9.1%,18.2%,18.48%,25.9%,28%,30.1%,39.9%,70%{transform:rotate(0deg) translateY(0)}4.2%,5.6%,7%,8.4%,30.8%,32.2%,33.6%,35%,36.4%,37.8%,39.2%{transform:rotate(-2deg) translateY(-.75px)}9.8%,10.85%{transform:rotate(-7deg) translateY(1px)}11.9%,13.3%,14.7%,16.1%,17.5%{transform:rotate(5deg) translateY(-.6px)}18.9%,20.3%,21.7%,23.1%,24.5%{transform:rotate(-4deg) translateY(-.6px)}26.6%,27.3%{transform:rotate(-6deg) translateY(1px)}}
+@keyframes hx-elf-grasp{0%,2.8%,8.4%,9.1%,28.35%,30.1%,39.9%,70%{transform:rotate(0deg)}3.5%,4.9%,6.3%,7.7%,30.8%,32.2%,33.6%,35%,36.4%,37.8%,39.2%{transform:rotate(12deg)}4.2%,5.6%,7%,8.75%,31.5%,32.9%,34.3%,35.7%,37.1%,38.5%{transform:rotate(-12deg)}9.8%,11.2%,18.2%,18.48%,26.6%,27.3%{transform:rotate(65deg)}28%{transform:rotate(33deg)}}
+@keyframes hx-elf-grasp-back{0%,2.8%,8.4%,9.1%,28.35%,30.1%,39.9%,70%{transform:rotate(0deg)}3.5%,4.9%,6.3%,7.7%,30.8%,32.2%,33.6%,35%,36.4%,37.8%,39.2%{transform:rotate(-11deg)}4.2%,5.6%,7%,8.75%,31.5%,32.9%,34.3%,35.7%,37.1%,38.5%{transform:rotate(11deg)}9.8%,11.2%,18.2%,18.48%,26.6%,27.3%{transform:rotate(75deg)}28%{transform:rotate(33deg)}}
 
+/* The prankster is driven by the same timeline; no extra page-wide animation. */
+#fallback .hx-year-prankster .hx-elf-leg,#fallback .hx-year-prankster .hx-elf-upper,#fallback .hx-year-prankster .hx-elf-arm{animation:none}
+#fallback .hx-year-impact{pointer-events:none}
 /* Give the last navigation link breathing room inside the header */
 #fallback .hx-site-header{box-sizing:border-box;padding-right:20px}
 #fallback .hx-site-header .hx-site-nav{margin-right:0;padding-right:4px;box-sizing:border-box}
@@ -2175,6 +2178,41 @@ body.hx-year-reading #fallback .hx-year-animated{display:none}
         <path d="M-7-36Q0-34 7-37L7-35Q0-32-7-34Z" fill="#f6d884" stroke="#bd9856" stroke-width=".45"/>
         <path d="M1-44Q3-40 7-40" fill="none" stroke="#c2e4ad" opacity=".65" stroke-width=".55"/><circle cx="11" cy="-40" r="2.1" fill="#ffe8a8" stroke="#c8a165" stroke-width=".5"/></g>
         <g class="hx-elf-arm hx-elf-front-arm"><path d="M-6-23Q-9-23-9-19L-9-16L-11-11" fill="none" stroke="#205b50" stroke-width="5.7" stroke-linecap="round"/><path d="M-6-23Q-9-23-9-19L-9-16L-11-11" fill="none" stroke="url(#hxElfSleeve)" stroke-width="4.4" stroke-linecap="round"/><path d="M-10-13L-8-12" stroke="#f1d17d" stroke-width="1.5"/><path d="M-12-11Q-14-9-13-7Q-12-6-10-7L-9-10L-10-12Z" fill="url(#hxElfSkin)" stroke="#bd8053" stroke-width=".45"/></g>
+      </g>
+    </g></g></g>
+    <g class="hx-year-impact" transform="translate(147 53)" opacity="0" fill="none" stroke="#ffd58b" stroke-linecap="round">
+      <path d="M-15 1l-8-4M-9-2l-5-7M-2-3l1-9M6-2l6-7M12 1l9-4" stroke-width="1.8"/>
+      <ellipse cy="2" rx="18" ry="2" stroke-width="1" opacity=".65"/>
+      <circle cx="-18" cy="-5" r="1" fill="#ffd58b"/><circle cx="16" cy="-8" r="1.3" fill="#ffd58b"/>
+    </g>
+    <g class="hx-year-elf hx-year-prankster" transform="translate(110 0)"><g transform="translate(142 44) scale(.69)"><g class="hx-elf-turn">
+      <defs>
+        <linearGradient id="hxPrankCoat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc19a"/><stop offset=".32" stop-color="#d96956"/><stop offset=".74" stop-color="#a34144"/><stop offset="1" stop-color="#542b3d"/></linearGradient>
+        <linearGradient id="hxPrankSleeve" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3ac89"/><stop offset=".5" stop-color="#c85b51"/><stop offset="1" stop-color="#873640"/></linearGradient>
+        <radialGradient id="hxPrankSkin" cx=".33" cy=".25" r=".8"><stop stop-color="#ffe1b4"/><stop offset=".68" stop-color="#e9ad77"/><stop offset="1" stop-color="#b9744b"/></radialGradient>
+        <linearGradient id="hxPrankBoot" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#455d67"/><stop offset=".6" stop-color="#20343d"/><stop offset="1" stop-color="#0b1822"/></linearGradient>
+        <linearGradient id="hxPrankHat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7a284"/><stop offset=".47" stop-color="#c64e50"/><stop offset="1" stop-color="#743141"/></linearGradient>
+      </defs>
+      <ellipse cx="1" cy="3" rx="11" ry="2.5" fill="#00091a" opacity=".54"/>
+      <g class="hx-elf-leg hx-elf-leg-back" style="--stride:-1"><path d="M1-13L6-13L6-6L5-2L2-2L2-7Z" fill="#537061" stroke="#173f43" stroke-width=".65"/><path d="M2-4H6L7 0L10 1Q10 3 7 3H1Q0 2 2-4Z" fill="url(#hxPrankBoot)" stroke="#122831" stroke-width=".65"/><path d="M2-2L6-2" stroke="#bca76e" stroke-width="1"/></g>
+      <g class="hx-elf-leg hx-elf-leg-front" style="--stride:1"><path d="M-6-13H-1L0-7L-1-2H-5L-5-7Z" fill="#4e876f" stroke="#1b4545" stroke-width=".65"/><path d="M-5-4H0L1 0L-5 2H-10Q-11 1-9 0L-6-1Z" fill="url(#hxPrankBoot)" stroke="#122831" stroke-width=".65"/><path d="M-5-2H-1" stroke="#e6c678" stroke-width="1.1"/></g>
+      <g class="hx-elf-upper">
+        <g class="hx-elf-arm hx-elf-rear-arm"><path d="M3-24Q7-24 8-21L7-17L6-12" fill="none" stroke="#7c3440" stroke-width="5.4" stroke-linecap="round"/><path d="M3-24Q7-24 8-21L7-17L6-12" fill="none" stroke="url(#hxPrankSleeve)" stroke-width="4.1" stroke-linecap="round"/><path d="M5-14L7-14" stroke="#e5c46f" stroke-width="1.5"/><path d="M5-12Q3-10 5-8Q8-8 8-11L7-13Z" fill="url(#hxPrankSkin)" stroke="#b77750" stroke-width=".45"/></g>
+        <path d="M-7-22Q-6-27 0-27Q5-27 8-22L9-14Q8-10 9-9Q2-6-8-10L-9-15Z" fill="url(#hxPrankCoat)" stroke="#6a3037" stroke-width=".85"/>
+        <path d="M-3-24L-1-15L3-10M-6-20L-7-13" fill="none" stroke="#add6a8" stroke-width=".65" opacity=".6"/>
+        <path d="M-8-14Q1-11 9-14L9-11Q1-9-8-11Z" fill="#243f3d" stroke="#12322e" stroke-width=".5"/>
+        <rect x="-6" y="-13.1" width="4" height="2.8" rx=".6" fill="#f5cc70" stroke="#6d592a" stroke-width=".45"/><circle cx="-3" cy="-19" r=".7" fill="#f4d277"/><circle cx="-2.5" cy="-16.7" r=".6" fill="#f4d277"/>
+        <path d="M-4-26L1-25L4-28L2-22L-2-21Z" fill="#6daf9d" stroke="#873a3c" stroke-width=".45"/>
+        <g class="hx-elf-head"><path d="M-4-27V-30L3-30L4-26" fill="#d69965"/>
+        <path d="M-4-35Q-6-37-3-39Q0-41 5-37Q8-34 6-29L3-26L-2-26Q-5-28-5-32L-8-32L-6-34Z" fill="url(#hxPrankSkin)" stroke="#ac714f" stroke-width=".6"/>
+        <path d="M2-37Q6-37 7-33L5-30L3-31" fill="#764d39" stroke="#4d332b" stroke-width=".4"/>
+        <ellipse cx="4" cy="-32" rx="1.6" ry="2.1" fill="#e2a876"/><path d="M3.8-32.7Q5-31.8 4.2-31" fill="none" stroke="#b2734c" stroke-width=".6"/>
+        <path d="M-4.8-34.7Q-3.2-35.6-2-34.8" fill="none" stroke="#604338" stroke-width=".7" stroke-linecap="round"/><ellipse cx="-3.8" cy="-33.8" rx=".75" ry=".85" fill="#1e2b33"/><circle cx="-4" cy="-34.1" r=".22" fill="#fff"/>
+        <path d="M-5.4-29.7Q-3.4-28.2-1-29.6" fill="none" stroke="#9f5f4c" stroke-width=".75" stroke-linecap="round"/>
+        <path d="M-7-36Q-6-42 1-45Q4-40 11-40L7-37L5-35Z" fill="url(#hxPrankHat)" stroke="#743141" stroke-width=".65"/>
+        <path d="M-7-36Q0-34 7-37L7-35Q0-32-7-34Z" fill="#f6d884" stroke="#bd9856" stroke-width=".45"/>
+        <path d="M1-44Q3-40 7-40" fill="none" stroke="#c2e4ad" opacity=".65" stroke-width=".55"/><circle cx="11" cy="-40" r="2.1" fill="#ffe8a8" stroke="#c8a165" stroke-width=".5"/></g>
+        <g class="hx-elf-arm hx-elf-front-arm"><path d="M-6-23Q-9-23-9-19L-9-16L-11-11" fill="none" stroke="#7c3440" stroke-width="5.7" stroke-linecap="round"/><path d="M-6-23Q-9-23-9-19L-9-16L-11-11" fill="none" stroke="url(#hxPrankSleeve)" stroke-width="4.4" stroke-linecap="round"/><path d="M-10-13L-8-12" stroke="#f1d17d" stroke-width="1.5"/><path d="M-12-11Q-14-9-13-7Q-12-6-10-7L-9-10L-10-12Z" fill="url(#hxPrankSkin)" stroke="#bd8053" stroke-width=".45"/></g>
       </g>
     </g></g></g>
     <g class="hx-year-reset-spark" transform="translate(122 27)">
@@ -2786,16 +2824,20 @@ body.hx-year-reading #fallback .hx-year-animated{display:none}
 (()=>{
   const scroller=document.getElementById('fallback'),scene=document.querySelector('.hx-year-scene');
   if(!scene)return;
-  const digit=scene.querySelector('.hx-year-digit'),text=scene.querySelector('.hx-year-digit-text'),elf=scene.querySelector('.hx-year-elf'),turn=scene.querySelector('.hx-elf-turn'),spark=scene.querySelector('.hx-year-reset-spark');
+  const digit=scene.querySelector('.hx-year-digit'),text=scene.querySelector('.hx-year-digit-text'),elf=scene.querySelector('.hx-year-elf'),turn=elf.querySelector('.hx-elf-turn'),spark=scene.querySelector('.hx-year-reset-spark');
+  const prank=scene.querySelector('.hx-year-prankster'),prankTurn=prank.querySelector('.hx-elf-turn'),impact=scene.querySelector('.hx-year-impact');
+  const legs=[...prank.querySelectorAll('.hx-elf-leg')],arms=[...prank.querySelectorAll('.hx-elf-arm')],upper=prank.querySelector('.hx-elf-upper');
   const reduced=window.matchMedia('(prefers-reduced-motion:reduce)');
+  const duration=40000,unit=280,holdAt=102*unit;
   const ease=t=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)};
   const range=(p,a,b)=>ease((p-a)/(b-a));
   const mix=(a,b,t)=>a+(b-a)*t;
   const move=(node,x,y)=>node.setAttribute('transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+')');
-  const changeDigit=(value,x,y,alpha=1)=>{if(text.textContent!==value)text.textContent=value;move(digit,x,y);digit.style.opacity=String(alpha);};
+  const changeDigit=(value,x,y,alpha=1,angle=0)=>{if(text.textContent!==value)text.textContent=value;digit.setAttribute('transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+') rotate('+angle.toFixed(2)+' 122 28)');digit.style.opacity=String(alpha);};
   let frame=0,elapsed=0,last=0,active=false,reading=false;
   function paint(p){
-    let x=110,y=0,dx=0,dy=0,value='6',alpha=1,glow=0;
+    let x=110,y=0,dx=0,dy=0,value='6',alpha=1,glow=0,angle=0;
+    let px=110,py=0,walk=0,reach=0,lean=0,face=1,hit=0;
     if(p<4){}
     else if(p<14){x=mix(110,0,range(p,4,14));}
     else if(p<16){const t=range(p,14,16);x=dx=t;y=dy=-3*t;}
@@ -2806,25 +2848,36 @@ body.hx-year-reading #fallback .hx-year-animated{display:none}
     else if(p<43){value='7';x=0;}
     else if(p<53){value='7';x=mix(0,55,range(p,43,53));}
     else if(p<57){value='7';x=mix(55,110,range(p,53,57));}
-    else if(p<89){value='7';}
-    else if(p<93){value='7';glow=range(p,89,92);alpha=1-range(p,91,93);}
-    else if(p<97){value='6';glow=1;alpha=range(p,93,97);}
-    else{value='6';glow=1-range(p,97,99);}
-    changeDigit(value,dx,dy,alpha);
+    else if(p<64){value='7';}
+    else if(p<72){value='7';px=mix(83,0,range(p,64,72));walk=Math.sin((p-64)*2.2);py=-Math.abs(walk)*1.3;}
+    else if(p<74){value='7';px=0;reach=77*range(p,72,74);lean=-7*range(p,72,74);}
+    else if(p<78){value='7';const t=range(p,74,78);px=20*t;dx=20*t;dy=-6*t;angle=24*t;reach=77;lean=8*t;walk=Math.sin((p-74)*2.5)*.65;}
+    else if(p<79.2){value='7';const t=(p-78)/1.2;px=20;dx=20+5*t;dy=mix(-6,15,t*t);angle=mix(24,-76,t*t);reach=mix(77,9,t*t);lean=mix(8,-21,t*t);}
+    else if(p<82){value='7';const t=(p-79.2)/2.8;px=20;dx=mix(25,22,t);dy=15-5*Math.sin(Math.PI*t)*Math.exp(-t);angle=mix(-76,-90,t);hit=Math.max(0,1-t*1.5);lean=-12*(1-t);}
+    else if(p<84){value='7';px=20;dx=22;dy=15;angle=-90;reach=50*range(p,82,84);lean=-12*range(p,82,84);}
+    else if(p<89){value='7';const t=range(p,84,89);px=mix(20,0,t);dx=mix(22,0,t);dy=mix(15,0,t);angle=mix(-90,0,t);reach=mix(50,72,t);lean=mix(-12,0,t);walk=Math.sin((p-84)*2.4)*.6;}
+    else if(p<91){value='7';px=0;reach=72*(1-range(p,89,91));}
+    else if(p<99){value='7';px=mix(0,110,range(p,91,99));face=-1;walk=Math.sin((p-91)*2.2);py=-Math.abs(walk)*1.3;}
+    else if(p<133){value='7';}
+    else if(p<136){value='7';glow=range(p,133,135);alpha=1-range(p,135,136);}
+    else if(p<140){value='6';glow=1;alpha=range(p,136,140);}
+    else{value='6';glow=1-range(p,140,142);}
+    changeDigit(value,dx,dy,alpha,angle);
     move(elf,x,y);
     turn.setAttribute('transform',p>=43&&p<57?'scale(-1 1)':'scale(1 1)');
-    spark.style.opacity=String(glow);
+    move(prank,px,py);prankTurn.setAttribute('transform','scale('+face+' 1)');
+    legs.forEach((node,i)=>node.style.transform='rotate('+((i?1:-1)*walk*22).toFixed(2)+'deg)');
+    arms.forEach((node,i)=>node.style.transform='rotate('+(reach+(i?1:-1)*walk*17).toFixed(2)+'deg)');
+    upper.style.transform='rotate('+lean.toFixed(2)+'deg)';
+    impact.style.opacity=String(hit);spark.style.opacity=String(glow);
   }
-  // Scrolling can suspend the story only once it has naturally reached 2027.
-  // Returning to the top resumes the long 2027 hold, never jumps to 2026.
-  const holdAt=57*280;
-  const isSettled=p=>p>=57&&p<89;
+  const isSettled=p=>(p>=57&&p<64)||(p>=99&&p<133);
   function stop(){active=false;cancelAnimationFrame(frame);frame=0;}
-  function holdYear(){stop();elapsed=holdAt;paint(57);document.body.classList.add('hx-year-reading');}
+  function holdYear(){stop();elapsed=holdAt;paint(102);document.body.classList.add('hx-year-reading');}
   function tick(now){
     if(!active)return;
-    elapsed=(elapsed+Math.max(0,now-last))%28000;last=now;
-    const p=elapsed/280;
+    elapsed=(elapsed+Math.max(0,now-last))%duration;last=now;
+    const p=elapsed/unit;
     paint(p);
     if(reading&&isSettled(p)){holdYear();return;}
     frame=requestAnimationFrame(tick);
@@ -2832,14 +2885,14 @@ body.hx-year-reading #fallback .hx-year-animated{display:none}
   function start(){
     document.body.classList.remove('hx-year-reading');
     if(active)return;
-    scene.querySelectorAll('.hx-elf-leg,.hx-elf-upper,.hx-elf-arm').forEach(node=>node.style.animationDelay='-'+elapsed+'ms');
-    active=true;last=performance.now();paint(elapsed/280);frame=requestAnimationFrame(tick);
+    elf.querySelectorAll('.hx-elf-leg,.hx-elf-upper,.hx-elf-arm').forEach(node=>node.style.animationDelay='-'+elapsed+'ms');
+    active=true;last=performance.now();paint(elapsed/unit);frame=requestAnimationFrame(tick);
   }
   function setReading(){
     reading=Math.max(window.scrollY||0,scroller?.scrollTop||0)>140;
     if(reduced.matches){holdYear();return;}
     if(document.hidden){stop();return;}
-    if(reading&&isSettled(elapsed/280)){holdYear();return;}
+    if(reading&&isSettled(elapsed/unit)){holdYear();return;}
     start();
   }
   setReading();window.addEventListener('scroll',setReading,{passive:true});scroller?.addEventListener('scroll',setReading,{passive:true});document.addEventListener('visibilitychange',setReading);reduced.addEventListener?.('change',setReading);
